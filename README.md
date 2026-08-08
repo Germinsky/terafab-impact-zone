@@ -2,7 +2,7 @@
 
 Local intelligence briefing for the **Bedias → Gibbons Creek** corridor in Grimes County, Texas.
 
-**Live site:** (enabled after deploy via GitHub Pages)
+**Live site:** https://germinsky.github.io/terafab-impact-zone/
 
 ## Sections
 
